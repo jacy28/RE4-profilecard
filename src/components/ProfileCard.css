@@ -1,0 +1,10 @@
+.profile-card{
+    width: 300px;
+    text-align: center;
+    border-radius: 20px;
+    background-color: purple;
+    color: white;
+    padding: 20px;
+    margin: 20px auto;
+    box-shadow: 6px 6px 4px rgba(0, 0, 0, 0.3);
+}
